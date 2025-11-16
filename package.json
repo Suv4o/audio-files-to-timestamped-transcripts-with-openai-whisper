@@ -1,0 +1,20 @@
+{
+    "name": "audio-files-to-timestamped-transcripts-with-openai-whisper",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "tsx --env-file=.env ./index.ts"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/node": "^24.10.1",
+        "tsx": "^4.20.6"
+    },
+    "dependencies": {
+        "openai": "^6.9.0"
+    }
+}
